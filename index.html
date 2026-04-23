@@ -9,9 +9,44 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <title>Coinbase - Buy and Sell Bitcoin, Ethereum, and more with trust</title>
+    <style>
+      #edu-disclaimer {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #1a1a2e;
+        color: #ffffff;
+        text-align: center;
+        padding: 10px 16px;
+        font-family: 'Inter', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        z-index: 999999;
+        box-sizing: border-box;
+        line-height: 1.5;
+      }
+      #edu-disclaimer span {
+        color: #f7d21a;
+      }
+    </style>
   </head>
   <body>
+    <!-- REQUIRED EDUCATIONAL DISCLAIMER -->
+    <div id="edu-disclaimer">
+      <span>⚠️ DISCLAIMER:</span> THIS PAGE WAS MADE AS A PERSONAL EDUCATIONAL PROJECT. This is <span>NOT</span> the official Coinbase site. The creator is <span>NOT</span> affiliated with Coinbase in any way. This is a personal project made for an educational exercise.
+    </div>
+
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <script>
+      // Push page content below the disclaimer banner
+      document.addEventListener('DOMContentLoaded', function () {
+        var banner = document.getElementById('edu-disclaimer');
+        if (banner) {
+          document.body.style.paddingTop = banner.offsetHeight + 'px';
+        }
+      });
+    </script>
   </body>
 </html>
