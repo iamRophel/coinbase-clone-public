@@ -1,6 +1,10 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/fcRde9Vj)
 # Coinbase Clone - React & Tailwind CSS Assignment
 
+## ⚠️ Disclaimer
+This project was made as a **personal educational exercise**. This is **NOT** the official Coinbase website. The creator of this project is **NOT** affiliated with Coinbase in any way. This page was built solely for learning purposes in connection with a web development assignment.
+
+
 ## 📋 Overview
 
 In this assignment, you will build a full clone of the [Coinbase](https://www.coinbase.com/) website using **React.js** and **Tailwind CSS**. This project will help you practice component-based architecture, client-side routing, responsive design, and modern CSS utilities.
@@ -98,3 +102,7 @@ Visit [coinbase.com](https://www.coinbase.com/)
 ## 🌐 Deployment on Netlify
 
 You must deploy your completed project on **Netlify**.
+
+
+## ⚠️ Disclaimer
+This project was made as a **personal educational exercise**. This is **NOT** the official Coinbase website. The creator of this project is **NOT** affiliated with Coinbase in any way. This page was built solely for learning purposes in connection with a web development assignment.
